@@ -17,7 +17,7 @@
 
 I'm a Data Analyst with hands-on experience in **data cleaning, exploratory data analysis (EDA), and data visualization** using Python, SQL, and Power BI. I turn unstructured datasets into clear, actionable insights through feature engineering and statistical analysis, and I've supported data-driven decision-making in administrative, training, and AI-focused environments.
 
-🎯 **I'm currently looking for an entry-level Data Analyst role** where I can apply my data cleaning, EDA, and reporting skills to support business decisions.
+🎯 **I'm currently looking for an Data Analyst role** where I can apply my data cleaning, EDA, and reporting skills to support business decisions.
 
 ---
 
@@ -56,14 +56,14 @@ Built a Power BI model evaluating ATM profitability across revenue, cost, and up
 
 - **Focus:** profitability analysis, KPI design, performance monitoring
 - **Tools:** Power BI
-- 🔗 [View Project](https://github.com/YOUR-USERNAME/atm-transactions-analysis)
+- 🔗 [View Project](https://github.com/3mr-27/ATM-Transactions-Cost-Analysis)
 
 ### ☕ Espresso Lab Coffee Analysis (Excel)
 Mapped customer behavior and transaction patterns by peak hour to guide staffing and inventory decisions.
 
 - **Focus:** customer behavior, peak-hour analysis, operational recommendations
 - **Tools:** Excel
-- 🔗 [View Project](https://github.com/YOUR-USERNAME/espresso-lab-coffee-analysis)
+- 🔗 [View Project](https://github.com/3mr-27/Espresso-Lab-Coffee-Analysis)
 
 ---
 
@@ -91,26 +91,11 @@ Mapped customer behavior and transaction patterns by peak hour to guide staffing
 - **Data Analysis Trainee**, NTI, Zagazig (Jun 2026 – Aug 2026)
 - **Data Analysis & Machine Learning Training**, Instant, Giza (Jun 2024 – Oct 2024): delivered insights from real datasets through analysis and visualization, and queried datasets with SQL for data extraction
 
----
-
-## 🙌 Volunteering
-
-- **External Relations Member**, IEEE HTI-SB (Jan 2022 – May 2025)
-
----
-
-## 🌍 Languages
-
-- Arabic: Native
-- English: Professional working proficiency
-
----
-
 ## 🤝 Let's Connect
 
-I'm open to entry-level Data Analyst opportunities and happy to talk about data, dashboards, or analytics.
+I'm open to Data Analyst opportunities and happy to talk about data, dashboards, or analytics.
 
 📫 **Email:** [ammribrahim27@gmail.com](mailto:ammribrahim27@gmail.com)
-💼 **LinkedIn:** [Add your LinkedIn link](https://www.linkedin.com/in/YOUR-LINKEDIN)
+💼 **LinkedIn:** [link](https://www.linkedin.com/in/amr-ibrahim27/)
 
 <p align="center">⭐ Thanks for stopping by!</p>
